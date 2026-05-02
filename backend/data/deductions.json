@@ -1,0 +1,20 @@
+[
+    {
+        "section": "80C",
+        "title": "Life Insurance, PPF, ELSS, EPF, etc.",
+        "description": "Deduction up to Rs 1.5 Lakhs for investments in life insurance premiums, provident fund, subscription to certain equity shares or debentures, etc.",
+        "limit": 150000
+    },
+    {
+        "section": "80D",
+        "title": "Medical Insurance Premium",
+        "description": "Deduction for medical insurance premium paid for self, spouse, children, and parents. Maximum deduction is Rs 25,000, and Rs 50,000 for senior citizens.",
+        "limit": 50000
+    },
+    {
+        "section": "80CCD(1B)",
+        "title": "National Pension System (NPS)",
+        "description": "Additional deduction up to Rs 50,000 for contributions to NPS, over and above the Rs 1.5 Lakh limit under 80C.",
+        "limit": 50000
+    }
+]

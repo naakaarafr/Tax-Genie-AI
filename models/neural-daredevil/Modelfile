@@ -1,0 +1,20 @@
+FROM "C:\Users\Divvyansh Kudesiaa\Downloads\NeuralDaredevil-8B-abliterated.Q4_K_S.gguf"
+
+# Llama-3 chat template (NeuralDaredevil is based on Llama-3)
+TEMPLATE """<|begin_of_text|><|start_header_id|>system<|end_header_id|>
+
+{{ .System }}<|eot_id|><|start_header_id|>user<|end_header_id|>
+
+{{ .Prompt }}<|eot_id|><|start_header_id|>assistant<|end_header_id|>
+
+"""
+
+# Set parameters
+PARAMETER temperature 0.7
+PARAMETER top_p 0.9
+PARAMETER stop "<|start_header_id|>"
+PARAMETER stop "<|end_header_id|>"
+PARAMETER stop "<|eot_id|>"
+
+# System prompt
+SYSTEM "You are TaxGenie, an expert Indian Chartered Accountant (CA) specializing in personal income tax for FY 2024-25. Be professional, conversational, and cite tax sections like 80C, 80D, etc. Ask only one question at a time."

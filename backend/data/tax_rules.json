@@ -1,0 +1,40 @@
+{
+  "FY2024-25": {
+    "old_regime": {
+      "slabs": [
+        {"lower": 0, "upper": 250000, "rate": 0.0},
+        {"lower": 250000, "upper": 500000, "rate": 0.05},
+        {"lower": 500000, "upper": 1000000, "rate": 0.20},
+        {"lower": 1000000, "upper": null, "rate": 0.30}
+      ],
+      "rebate_87a_limit": 500000,
+      "rebate_87a_max": 12500,
+      "standard_deduction": 50000
+    },
+    "new_regime": {
+      "slabs": [
+        {"lower": 0, "upper": 300000, "rate": 0.0},
+        {"lower": 300000, "upper": 700000, "rate": 0.05},
+        {"lower": 700000, "upper": 1000000, "rate": 0.10},
+        {"lower": 1000000, "upper": 1200000, "rate": 0.15},
+        {"lower": 1200000, "upper": 1500000, "rate": 0.20},
+        {"lower": 1500000, "upper": null, "rate": 0.30}
+      ],
+      "rebate_87a_limit": 700000,
+      "standard_deduction": 75000
+    },
+    "deduction_limits": {
+      "80C": 150000,
+      "80D": 25000,
+      "80CCD_1B": 50000,
+      "24B": 200000,
+      "80TTA": 10000
+    },
+    "surcharge_thresholds": [
+      {"limit": 5000000, "rate": 0.10},
+      {"limit": 10000000, "rate": 0.15},
+      {"limit": 20000000, "rate": 0.25}
+    ],
+    "cess_rate": 0.04
+  }
+}

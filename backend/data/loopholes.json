@@ -1,0 +1,96 @@
+[
+  {
+    "type": "illegal",
+    "category": "Income Concealment",
+    "title": "Hiding Freelance or Cash Income",
+    "step_by_step": "1. Receive payment in cash or via secondary UPI ID linked to a relative's account. 2. Deliberately keep individual client invoices below Rs. 30,000 to avoid TDS deduction under Section 194J. 3. If client insists on UPI, use 3-4 different registered accounts to split deposits. 4. Never issue GST invoices if turnover stays below Rs. 20L threshold. 5. File ITR showing only salary income; freelance income is omitted entirely. 6. Cash is gradually withdrawn and used for gold purchases or routed into real estate.",
+    "documents_and_tools": "Multiple UPI accounts (PhonePe/GPay under relatives' PANs), personal current account not linked to GST, no written contracts with clients, cash-preferring clients from jewelry/real estate/retail sectors, dormant bank accounts reopened for routing funds.",
+    "detection_avoidance": "Keep per-client payments below Rs. 30,000 (194J TDS threshold). Avoid lump-sum credits. Spread across accounts so no single account exceeds Rs. 10L annual credit (SFT reporting threshold). Avoid digital paper trails by preferring cash or informal UPI settlements. Use relatives' names for sub-contracts.",
+    "who_uses_it": "Primarily freelancers (graphic designers, coders, consultants), doctors receiving OPD cash fees, tutors, real estate agents, and small traders. Most common in the Rs. 5L-25L income bracket where the tax saved is meaningful but risk appetite is still high.",
+    "real_numbers": "Freelance income: Rs. 18L/year. Declared: Rs. 0. Tax that should have been paid (New Regime): approx Rs. 1.5L. By hiding it, they save Rs. 1.5L. If caught: penalty 3x = Rs. 4.5L + prosecution. NET LOSS vs LEGAL: Under 44ADA, they'd only pay tax on Rs. 9L (50% of 18L). After standard deduction Rs. 75K = taxable Rs. 8.25L. Tax = Rs. 45,500. So legal tax was just Rs. 45,500 — not Rs. 1.5L. The evasion wasn't even worth it.",
+    "law_violated": "Section 276C Income Tax Act — Wilful attempt to evade tax",
+    "punishment": "Imprisonment 6 months to 7 years (non-bailable). Penalty up to 3x evaded tax. ITD now uses AIS to cross-reference all UPI inflows, bank credits, GST filings, and 26AS data. Detection rate has increased 3x since 2022.",
+    "legal_alternative": "Section 44ADA: Pay tax on 50% of gross freelance receipts, no expense documentation needed. On Rs. 18L income, taxable = Rs. 9L. After Rs. 75K standard deduction = Rs. 8.25L. Tax owed = ~Rs. 45,500 only. Fully compliant, minimal paperwork."
+  },
+  {
+    "type": "illegal",
+    "category": "HRA Fraud",
+    "title": "Fake House Rent Allowance (HRA) Receipts",
+    "step_by_step": "1. Employee lives in parents' or in-laws' property (which they own). 2. Drafts a formal rent agreement on Rs. 100 stamp paper showing monthly rent of Rs. 25,000 (Rs. 3L/year). 3. Creates month-wise rent receipts using templates downloaded online, signed by the 'landlord' parent. 4. Submits to employer's HR/payroll for HRA exemption claim before March. 5. No actual bank transfer is made — cash is sometimes given and returned informally. 6. More sophisticated variant: actual bank transfer is made, parent then withdraws cash and returns it.",
+    "documents_and_tools": "Stamp paper rent agreement (Rs. 100), manually created rent receipts (MS Word), landlord's PAN (required for rent > Rs. 1L/year), sometimes a rubber stamp of the 'landlord'. In the bank-transfer variant: NEFT transfer records + cash withdrawal receipts are the paper trail.",
+    "detection_avoidance": "Keep rent below Rs. 8,333/month (Rs. 1L/year) to avoid mandatory PAN submission. Use a parent who has no other rental income declared, reducing the mismatch flag. Ensure the property is actually in the parent's name in the registry. Do not show the same property address in both the employee's ITR (as HRA) and the parent's ITR (as self-occupied — they must declare it as 'let out').",
+    "who_uses_it": "Salaried employees in metros earning Rs. 8L-30L who receive significant HRA as part of CTC. Most common in IT sector employees. Particularly prevalent where employee stays with parents in a self-owned house.",
+    "real_numbers": "Basic salary: Rs. 60,000/month. HRA received: Rs. 30,000/month. Fake rent claimed: Rs. 25,000/month. HRA exemption = min(30K, 25K-6K, 30K) = Rs. 19,000/month = Rs. 2.28L/year. Tax saving at 30% bracket = Rs. 68,400/year. If caught: 200% penalty = Rs. 1.36L + disallowance of full HRA + potential prosecution. Real legal saving using genuine rent to parents: exactly the same Rs. 68,400 — but the parent must declare Rs. 3L as rental income (taxed at their slab, likely 0% if they're a senior citizen).",
+    "law_violated": "Section 276C (tax evasion) + Section 277 (false statement in ITR verification). Criminal offense.",
+    "punishment": "Disallowance of entire HRA claim + 200% penalty on tax underpaid + imprisonment up to 7 years under Section 277. Employer faces TDS liability shortfall.",
+    "legal_alternative": "Pay actual rent to parents via bank transfer. They declare it as rental income. If they are senior citizens with no other income, the first Rs. 3L is tax-free. Family saves the full Rs. 68,400 tax legally with zero risk."
+  },
+  {
+    "type": "illegal",
+    "category": "Bogus Deductions",
+    "title": "Fake 80G Donation Receipts via Complicit NGOs",
+    "step_by_step": "1. Identify an NGO operator (usually found via word-of-mouth in CA networks or online classifieds) who issues 80G receipts for a commission. 2. Agree on a donation amount (e.g., Rs. 2L) and commission rate (typically 10-15%). 3. Pay the operator Rs. 20,000-30,000 in cash or via informal transfer. 4. Receive an official-looking 80G receipt from a legitimately registered trust showing a Rs. 2L donation. 5. Claim 50% of Rs. 2L = Rs. 1L as deduction in ITR under Section 80G. 6. Save Rs. 30,000 in tax (30% bracket) while spending only Rs. 20,000 — net gain Rs. 10,000.",
+    "documents_and_tools": "80G certificate of the NGO (valid registration number), official receipt on trust letterhead with rubber stamp, PAN of the trust. The NGO may or may not be genuinely registered — some operators run multiple shell trusts specifically for this. Receipts are indistinguishable from genuine ones.",
+    "detection_avoidance": "Use NGOs that are genuinely 80G-registered (makes verification harder). Keep individual claims to Rs. 1-2L to avoid large-amount scrutiny. Do not use the same NGO year after year if it appears in ITD watchlists. Some operators rotate across multiple registered trusts annually.",
+    "who_uses_it": "Salaried employees in 30% tax bracket, business owners, doctors, and lawyers. Particularly common in cities like Delhi, Mumbai, and Ahmedabad where the informal CA/operator network is well-established. Income bracket: Rs. 15L+.",
+    "real_numbers": "Claimed donation: Rs. 2,00,000. Deduction allowed (50%): Rs. 1,00,000. Tax saving at 30% slab: Rs. 30,000. Actual cash paid to operator: Rs. 25,000. Illegal net profit: Rs. 5,000. If caught: 200% penalty on Rs. 30,000 = Rs. 60,000 fine + disallowance + prosecution. The math makes no sense — risk vastly outweighs reward.",
+    "law_violated": "Section 276C (tax evasion) + Section 277 (false verification). NGO operators face additional IPC charges for forgery and cheating.",
+    "punishment": "Full disallowance of 80G claim. 200% penalty. Imprisonment 6 months to 7 years. CBDT maintains a searchable database of suspect NGOs — many have been struck off.",
+    "legal_alternative": "Donate to legitimate PM CARES Fund, CRY, Akshaya Patra — these give 100% deduction (not just 50%). Or invest Rs. 2L in NPS under Section 80CCD(1B) for guaranteed Rs. 2L deduction with real wealth creation."
+  },
+  {
+    "type": "illegal",
+    "category": "Business Expense Manipulation",
+    "title": "Inflating Business Expenses with Bogus Invoices (Shell Vendors)",
+    "step_by_step": "1. Business owner identifies a friendly vendor or creates a shell proprietorship in a relative's name. 2. Raises fictitious invoices for services like 'consulting', 'marketing', 'software maintenance', or 'raw material supply' — services that are hard to physically verify. 3. Pays the vendor via NEFT/RTGS (creating a legitimate-looking paper trail). 4. Vendor withdraws cash and returns it to the business owner minus a 2-5% handling fee. 5. The business books the expense, reducing net profit and taxable income. 6. On personal side: petrol, mobile bills, restaurant bills, family vacations, and spouse's shopping are routed through the business as 'business entertainment' or 'travel expenses'.",
+    "documents_and_tools": "Shell proprietorship/LLP in relative's name with GST registration, professionally printed invoices with GSTIN, supporting delivery challans or service completion certificates (backdated), business credit card for personal expenses, tally/QuickBooks entries to bury the expense in overhead categories.",
+    "detection_avoidance": "Keep individual shell vendor payments below Rs. 20,000 cash (Section 269ST limit). Register the shell with GST to make invoices look legitimate. Ensure the shell vendor also files GSTR-1 showing the supply (otherwise ITC mismatch triggers scrutiny). Spread inflated expenses across multiple categories to avoid any single head looking disproportionate.",
+    "who_uses_it": "Small to mid-size business owners, doctors running clinics, lawyers, traders, and contractors. Extremely common in businesses with gross turnover of Rs. 50L to Rs. 5Cr. Also used by salaried employees who also run a side proprietorship to absorb personal expenses.",
+    "real_numbers": "Business revenue: Rs. 1Cr. Actual expenses: Rs. 40L. Inflated via bogus invoices: additional Rs. 20L claimed. Taxable profit without fraud: Rs. 60L (tax ~Rs. 16.5L). With bogus invoices: taxable profit Rs. 40L (tax ~Rs. 9.5L). Tax saved: Rs. 7L. Cash paid to shell vendor: Rs. 1L commission. Net illegal gain: Rs. 6L. If caught: disallowance of Rs. 20L + 200% penalty (Rs. 14L) + GST demand + prosecution. Total exposure: Rs. 30L+.",
+    "law_violated": "Section 276C Income Tax Act + GST Act Section 132 (false ITC claims, up to 5 years imprisonment) + IPC Section 420 (cheating).",
+    "punishment": "Tax demand on disallowed expenses + 200% penalty. GST ITC reversal + 24% interest. Imprisonment under IT Act up to 7 years, under GST Act up to 5 years. Both prosecutions can run simultaneously.",
+    "legal_alternative": "Section 44AD: For eligible businesses under Rs. 3Cr turnover, declare 8% (or 6% for digital receipts) of revenue as profit — no expense documentation required at all. On Rs. 1Cr turnover, taxable income = Rs. 6L, tax = Rs. 0 (below threshold). Completely legal, no audit risk."
+  },
+  {
+    "type": "illegal",
+    "category": "Property & Wealth Concealment",
+    "title": "Benami Property Transactions",
+    "step_by_step": "1. High-net-worth individual (HNI) accumulates unaccounted cash from business or other sources. 2. Identifies a property (apartment, plot, or commercial space). 3. Purchases it in the name of a spouse, elderly parent, or trusted employee (the 'benamidar') — who has no verifiable income to justify the purchase. 4. All registry documents, KYC, and possession papers are in the benamidar's name. 5. The real owner (beneficial owner) controls the property — pays maintenance, receives rent, and takes sale proceeds. 6. Rental income is either not declared or shown in the benamidar's ITR at a very low rate.",
+    "documents_and_tools": "Sale deed in benamidar's name, Power of Attorney (PoA) given by benamidar to real owner (for managing the property), cash payments directly to builder bypassing registry, 'agreement to sell' documents held privately by real owner, property purchased through builder's unofficial 'black component' (split pricing).",
+    "detection_avoidance": "Choose a benamidar with some declared income (even small) to give superficial plausibility. Avoid GPA (General Power of Attorney) as it's a known red flag for ITD. Do not let the real owner's name appear anywhere — utility bills, maintenance records, or society committee roles. Keep rental income undeclared or show it as agricultural income (exempt).",
+    "who_uses_it": "Politicians, senior bureaucrats, businessmen with large cash incomes, real estate developers using their own 'black component', and professionals like doctors and lawyers with significant unaccounted cash. Common in metros and tier-2 cities during property boom phases.",
+    "real_numbers": "Property value: Rs. 2Cr. Real owner has Rs. 2Cr in unaccounted cash. Puts it in wife's name (housewife, no income). Annual rent from property: Rs. 12L (undeclared). Tax saved on Rs. 2Cr investment by not reporting source: Rs. 60L+ (if treated as unexplained income under Section 68, taxed at 60% + surcharge = ~Rs. 1.4Cr). If caught under Benami Act: property confiscated entirely (Rs. 2Cr loss) + imprisonment 1-7 years + 25% fine on FMV = Rs. 50L. Total loss: Rs. 2.5Cr.",
+    "law_violated": "Benami Transactions (Prohibition) Amendment Act 2016 — Sections 3, 4, 5. Also Section 68 IT Act (unexplained cash credits) at 60% + 25% surcharge.",
+    "punishment": "Confiscation of the entire property with zero compensation. Imprisonment 1 to 7 years for both benamidar and beneficial owner. Fine up to 25% of fair market value. Non-bailable offense.",
+    "legal_alternative": "Gift money to spouse/parent legally under Section 56(2) — gifts between specified relatives are fully tax-free. They buy property in their name with gifted funds (declare gift in ITR). Property income taxed in their hands at their bracket. Fully legal, no confiscation risk."
+  },
+  {
+    "type": "illegal",
+    "category": "Capital Gains Manipulation",
+    "title": "Penny Stock / Circular Trading for Black Money Laundering via LTCG",
+    "step_by_step": "1. Operator identifies a listed penny stock on BSE (SME or main board) with very low float and minimal surveillance. 2. Accumulates shares at Rs. 1-2 each over months through off-market transfers at a pre-agreed price. 3. Person with black money (let's say Rs. 50L cash) pays the operator Rs. 7-10L as 'conversion fee'. 4. Operator artificially pumps stock price through circular trades (buy-sell between connected parties) to Rs. 80-100. 5. Black money holder shows they 'bought' shares at Rs. 2 (on paper) and 'sold' at Rs. 100. 6. LTCG of Rs. 48L claimed — taxed at just 10% above Rs. 1L exemption = Rs. 4.7L tax. The Rs. 50L black money is now 'clean' at a total cost of Rs. 14.7L (10% fee + tax).",
+    "documents_and_tools": "Stock broker (complicit or unknowing), demat account, off-market transfer forms (form for transfer of securities without exchange), contract notes from broker, bank trail showing 'share purchase' (often fabricated using circular fund routing). The entire chain appears as a legitimate equity investment.",
+    "detection_avoidance": "Use scrips that are not already on ITD's watch list of 2,000+ identified penny stocks. Ensure holding period is 12+ months to qualify for LTCG (not STCG at 15%). Use a broker who issues legitimate contract notes. Spread across 2-3 scrips and multiple family members to reduce the per-person gain below scrutiny thresholds.",
+    "who_uses_it": "Real estate developers, politicians, large traders, and businessmen with cash income in the Rs. 20L to 5Cr range. Also used by professionals who received cash payments over years. Common in Kolkata, Delhi, and Ahmedabad markets historically.",
+    "real_numbers": "Black cash: Rs. 50L. Penny stock conversion fee to operator: Rs. 7L. Fabricated LTCG: Rs. 48L. Tax declared on LTCG: Rs. 4.7L. Total cost of laundering: Rs. 11.7L (23%). If caught: Section 115BBE applies — 60% flat tax + 25% surcharge + 4% cess = effective 83% tax on Rs. 50L = Rs. 41.5L tax + 10% penalty = Rs. 46.5L. Plus criminal prosecution. The entire Rs. 50L and more is gone.",
+    "law_violated": "Section 68 IT Act (unexplained cash credits) + Section 115BBE (83% tax on unexplained income) + SEBI PFUTP Regulations (fraudulent trading) + Prevention of Money Laundering Act (PMLA) 2002.",
+    "punishment": "Tax at 83% on entire amount (Section 115BBE). Additional 10% penalty. SEBI lifetime market ban. PMLA prosecution: imprisonment 3 to 7 years + property attachment. ED involvement likely for amounts above Rs. 1Cr.",
+    "legal_alternative": "Legitimate tax harvesting: Book LTCG up to Rs. 1.25L/year tax-free (post-Budget 2024 threshold). Invest in ELSS for 80C. Use HUF structure to split income legally. Set up a legitimate business and expense genuine costs under Section 37."
+  },
+  {
+    "type": "legal",
+    "category": "Rent Optimization",
+    "title": "Paying Rent to Parents (Legal HRA Strategy)",
+    "description": "Pay genuine rent via bank transfer to parents who own the property. They declare it as rental income. If parents are senior citizens with no other income, the first Rs. 3L is tax-free in their hands. You claim full HRA exemption under Section 10(13A). Family saves the tax delta between your bracket and their bracket.",
+    "section": "10(13A)",
+    "limit": "Minimum of: Actual HRA received, 50% basic (metro)/40% (non-metro), or Rent paid minus 10% of basic"
+  },
+  {
+    "type": "legal",
+    "category": "Income Splitting",
+    "title": "Gifting to Spouse or Parent for Investment Income Splitting",
+    "description": "Gift funds to a low-income family member (tax-free under Section 56(2) for specified relatives). They invest in FDs, debt MFs, or property. Their investment returns are taxed at their slab rate (potentially 0%). Can save 20-30% on the investment income annually with zero legal risk.",
+    "section": "56(2)(x)",
+    "limit": "No monetary limit on gifts to specified relatives. Gift deed recommended for amounts above Rs. 5L."
+  }
+]
