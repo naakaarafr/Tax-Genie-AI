@@ -150,22 +150,6 @@ The frontend is a "Tactical Terminal" designed for high-density information disp
 
 ---
 
-## 🦈 Pull Shark badge contribution guidelines
-If you are looking to earn your **Pull Shark** badge by contributing to this repository, follow these steps:
-1. **Fork** this repository.
-2. **Clone** your fork to your local system.
-3. Create a branch: `git checkout -b feature/your-feature-name`.
-4. Make clear, documented improvements to the frontend terminal UI, the backend API, or the tax engine.
-5. Create a Pull Request (PR) describing your changes clearly.
-6. Once merged, you'll receive the Pull Shark badge!
-
----
-
-## 👥 Pair Extraordinaire badge guidelines
-If you are looking to earn your **Pair Extraordinaire** badge, you need to merge a pull request containing a commit with a co-author. Here is how you can write a commit message to include a co-author:
-```text
-Commit message description
-
 Co-authored-by: Co-author Name <coauthor-email@users.noreply.github.com>
 ```
 Once this pull request is merged, both the author and the co-author will receive the badge!
