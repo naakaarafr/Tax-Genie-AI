@@ -148,11 +148,6 @@ The frontend is a "Tactical Terminal" designed for high-density information disp
 
 *TaxGenie is intended for advisory purposes only. Consult a human CA for final filings.*
 
----
-
-Co-authored-by: Co-author Name <coauthor-email@users.noreply.github.com>
-```
-Once this pull request is merged, both the author and the co-author will receive the badge!
 
 
 
