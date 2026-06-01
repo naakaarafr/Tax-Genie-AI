@@ -147,3 +147,15 @@ The frontend is a "Tactical Terminal" designed for high-density information disp
 ---
 
 *TaxGenie is intended for advisory purposes only. Consult a human CA for final filings.*
+
+---
+
+## 🦈 Pull Shark badge contribution guidelines
+If you are looking to earn your **Pull Shark** badge by contributing to this repository, follow these steps:
+1. **Fork** this repository.
+2. **Clone** your fork to your local system.
+3. Create a branch: `git checkout -b feature/your-feature-name`.
+4. Make clear, documented improvements to the frontend terminal UI, the backend API, or the tax engine.
+5. Create a Pull Request (PR) describing your changes clearly.
+6. Once merged, you'll receive the Pull Shark badge!
+
